@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  background-color: rgb(44, 57, 73);
+  height: 100%;
+}
+.griddy {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 20% 1fr 30%;
+  gap: 0.25%;
+  min-height: 100%;
+}
+div {
+  padding: 2%;
+}
+section {
+  background-color: rgb(72, 85, 102);
+  min-height: max-content;
+  padding: 4%;
+}
+section h2,
+p {
+  margin: 5%;
+}
+button {
+  background-color: rgb(60, 71, 86);
+  border-style: solid;
+  padding: 0.75%;
+}
+button:hover {
+  cursor: pointer;
+}
